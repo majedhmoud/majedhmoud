@@ -2,6 +2,8 @@
 
 **Full-Stack Developer** · Damascus, Syria
 
+## About
+
 I build Django REST APIs and integrate them with Flutter apps. I’m an Information Technology Engineering graduate from the University of Kalamoon with hands-on experience in the MERN stack, NestJS, Next.js, and Expo.
 
 ## Featured projects
@@ -14,16 +16,6 @@ University graduation project for managing campus services. I built Django REST 
 
 Bytes4Future internship hackathon project for managing tenders, sealed bids, committee evaluations, and awards. I developed NestJS REST APIs and PostgreSQL models using Prisma, helped connect the Next.js web portal and Expo supplier app to the shared API, and documented the API contracts, database design, and evaluation workflows.
 
-## Tech stack
-
-| Area | Tools |
-| --- | --- |
-| Languages | Python, JavaScript, Dart, C++ |
-| Backend | Django, Django REST Framework, Node.js, Express, NestJS |
-| Web and mobile | React, Next.js, Flutter, React Native, Expo |
-| Databases and ORM | PostgreSQL, MongoDB, MySQL, Prisma |
-| Development and automation | Git, GitHub, Docker Compose, n8n |
-
 ## Experience
 
 - **Full-Stack Development Intern · AKF / Bytes4Future** (Aug–Dec 2026) — Completed 10 training projects while developing JavaScript and MERN-stack fundamentals. The program also covered life skills, business, and English.
@@ -34,6 +26,29 @@ Bytes4Future internship hackathon project for managing tenders, sealed bids, com
 ## Education
 
 **Information Technology Engineering**, University of Kalamoon (2020–2025)
+
+## Licenses & certifications
+
+| Certification | Issuer | Date |
+| --- | --- | --- |
+| Bytes4Future: Junior Full Stack Developer | Aga Khan Foundation | Aug–Dec 2026 (program dates) |
+| App Development \| Flutter Lvl.1 | Focal X Agency | Dec 2023 |
+| Syrian Collegiate Programming Contest — Honorable Mention | ICPC | Aug 23–24, 2023 |
+| Syrian Private Universities Collegiate Programming Contest — Seventh Place (Individual Certificate) | ICPC | Jun 9–10, 2023 |
+| Syrian Private Universities Collegiate Programming Contest — Seventh Place (Team Certificate) | ICPC | Jun 9–10, 2023 |
+| Syrian Private Universities Collegiate Programming Contest — Certificate of Achievement | ICPC | Jun 18–19, 2022 |
+
+[View the certificates and attached PDFs on LinkedIn](https://www.linkedin.com/in/majedhmoud/details/certifications/)
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, Dart, C++ |
+| Backend | Django, Django REST Framework, Node.js, Express, NestJS |
+| Web and mobile | React, Next.js, Flutter, React Native, Expo |
+| Databases and ORM | PostgreSQL, MongoDB, MySQL, Prisma |
+| Development and automation | Git, GitHub, Docker Compose, n8n |
 
 ## Contact
 
