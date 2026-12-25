@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer
 
-📍 Damascus, Syria
+📍 Hama, Syria
 
 <img src="https://komarev.com/ghpvc/?username=majedhmoud&amp;label=Profile%20views&amp;color=0e75b6&amp;style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/badge/Bytes4Future-10%20Training%20Projects-238636?style=for-the-badge" alt="10 Bytes4Future training projects completed" />
