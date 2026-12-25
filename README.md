@@ -81,6 +81,10 @@ My projects include a university services platform and a procurement platform wi
 
 ## 💼 Professional Experience
 
+### SCPC Platform · WordPress Training Project
+
+- Built a local WordPress site for competitive programming events and workshops. Organized listings using posts and categories, and managed event dates, venues, and external registration links through the WordPress dashboard.
+
 ### Full-Stack Development Intern · Aga Khan Foundation / Bytes4Future
 *August–December 2026*
 
