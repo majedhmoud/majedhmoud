@@ -25,7 +25,7 @@
 
 I’m a full-stack developer and an Information Technology Engineering graduate from the University of Kalamoon. I build **Django REST APIs with PostgreSQL**, connect them to **Flutter apps**, and have hands-on experience with the **MERN stack, NestJS, Next.js, and Expo**.
 
-My projects include a university services platform and a procurement platform with web and mobile clients. I also volunteer with Aga Khan Health Services and have competed in SCPC and coached university students in competitive programming.
+My projects include a university services platform and a procurement platform with web and mobile clients. I also built a local WordPress site and used its dashboard to manage event listings and categories. I volunteer with Aga Khan Health Services and have competed in SCPC and coached university students in competitive programming.
 
 ## 🎯 Currently
 
@@ -47,6 +47,7 @@ My projects include a university services platform and a procurement platform wi
 
 **🖥️ Web and mobile**
 
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-027DFD?style=for-the-badge&logo=flutter&logoColor=white)
@@ -81,10 +82,6 @@ My projects include a university services platform and a procurement platform wi
 
 ## 💼 Professional Experience
 
-### SCPC Platform · WordPress Training Project
-
-- Built a local WordPress site for competitive programming events and workshops. Organized listings using posts and categories, and managed event dates, venues, and external registration links through the WordPress dashboard.
-
 ### Full-Stack Development Intern · Aga Khan Foundation / Bytes4Future
 *August–December 2026*
 
@@ -107,6 +104,10 @@ My projects include a university services platform and a procurement platform wi
 *July 2023–January 2024*
 
 - Contributed authentication screens, course views, messaging screens, and reusable widgets to a team Flutter application.
+
+### SCPC Platform · WordPress Training Project
+
+- Built a local WordPress site for competitive programming events and workshops. Organized listings using posts and categories, and managed event dates, venues, and external registration links through the WordPress dashboard.
 
 ---
 
